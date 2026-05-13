@@ -61,3 +61,10 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+# Все текстовые файлы (скрипты, сцены, префабы) в формате LF
+*.cs text eol=lf
+*.shader text eol=lf
+*.json text eol=lf
+*.unity text text eol=lf
+*.prefab text eol=lf
+*.mat text eol=lf
